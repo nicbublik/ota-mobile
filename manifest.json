@@ -1,0 +1,19 @@
+{
+    "product": "ESP32_V3_Mobile",
+    "firmware": {
+        "version": "0.1.4-1",
+        "url": "firmware.bin",
+        "size": 0,
+        "md5": "",
+        "changelog": "Initial OTA release"
+    },
+    "filesystem": {
+        "version": "0.1.0-3",
+        "url": "littlefs.bin",
+        "size": 0,
+        "md5": "",
+        "changelog": "Initial FS release"
+    },
+    "min_version": "0.1.0",
+    "released": "2026-03-11"
+}
